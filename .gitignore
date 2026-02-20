@@ -1,0 +1,17 @@
+# upload folder
+/src/main/webapp/upload/
+
+# build files
+target/
+build/
+
+# IDE
+.idea/
+.gradle/
+
+# logs
+*.log
+
+# jar/war
+*.jar
+*.war
